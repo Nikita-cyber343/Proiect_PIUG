@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despre - Café Noir</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXX-Y"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-XXXXX-Y');
+    </script>
+</head>
+
+<!-- ==================== FIXED BUTTONS CU TOOLTIP ANIMAT ==================== -->
+<div class="fixed-buttons">
+    <button class="scroll-btn" onclick="scrollToTop()">Up</button>
+    <button class="scroll-btn" onclick="scrollToBottom()">Down</button>
+    
+    <!-- HELP BUTTON CU TOOLTIP -->
+    <div class="help-container">
+        <button class="help-btn">?</button>
+        <div class="help-tooltip">
+            <div class="tooltip-arrow"></div>
+            <div class="tooltip-content">
+                <strong>Bine ai venit la Café Noir!</strong><br><br>
+                Navighează prin meniu sus<br>
+                Caută cafea în bara de căutare<br>
+                Apasă Up/Down pentru scroll rapid<br>
+                Schimbă tema cu Moon/Sun<br><br>
+                <em>Orice întrebare? Scrie-ne la contact!</em>
+            </div>
+        </div>
+    </div>
+</div>
+
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Café Noir</a>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="products.html">Produse</a></li>
+            <li><a href="about.html" class="active">Despre</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <input type="text" id="searchInput" placeholder="Caută cafea...">
+            <button class="search-btn" onclick="searchFunction()">Search</button>
+            <button id="themeToggle" class="theme-btn">Moon</button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO ABOUT ==================== -->
+    <section class="hero" style="min-height: 70vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('assets/img/about-hero.jpg') center/cover no-repeat;">
+        <div class="hero-content" style="text-align: center; max-width: 800px;">
+            <h1 style="color: white; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">Povestea Café Noir</h1>
+            <p style="color: #eee; font-size: 1.3rem;">Din pasiune pentru cafea, până la ceașca ta.</p>
+        </div>
+    </section>
+
+    <!-- ==================== STORY SECTION ==================== -->
+    <section style="padding: 4rem 5%; max-width: 1200px; margin: 0 auto;">
+        <div style="display: flex; flex-wrap: wrap; gap: 3rem; align-items: center;">
+            <div style="flex: 1; min-width: 300px;">
+                <h2>De unde a început totul</h2>
+                <p style="margin: 1.5rem 0; font-size: 1.1rem;">
+                    În 2018, într-un mic atelier din București, am început să prăjim boabe de cafea cu o pasiune care nu se găsește în supermarket.
+                </p>
+                <p style="margin: 1.5rem 0; font-size: 1.1rem;">
+                    Călătorim în Etiopia, Columbia, Kenya pentru a selecta <strong>doar boabe de cafea 100% Arabica, specialty grade (peste 85 puncte)</strong>.
+                </p>
+                <p style="font-size: 1.1rem;">
+                    Fiecare lot este prăjit manual, în loturi mici, pentru a scoate în evidență aromele unice.
+                </p>
+            </div>
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <img src="assets/img/roaster.jpg" alt="Prăjitor de cafea" style="border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VALUES ==================== -->
+    <section style="background: #f9f5f0; padding: 4rem 5%; text-align: center;">
+        <h2>Valorile Noastre</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 2rem; max-width: 1000px; margin-left: auto; margin-right: auto;">
+            <div style="flex: 1; min-width: 220px; background: white; padding: 2rem; border-radius: 16px; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+                <i class="fas fa-seedling" style="font-size: 2.5rem; color: var(--accent-green); margin-bottom: 1rem;"></i>
+                <h3>Calitate</h3>
+                <p>Doar boabe cu scor peste 85/100</p>
+            </div>
+            <div style="flex: 1; min-width: 220px; background: white; padding: 2rem; border-radius: 16px; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+                <i class="fas fa-leaf" style="font-size: 2.5rem; color: var(--accent-green); margin-bottom: 1rem;"></i>
+                <h3>Sustenabilitate</h3>
+                <p>Parteneriate directe cu fermieri</p>
+            </div>
+            <div style="flex: 1; min-width: 220px; background: white; padding: 2rem; border-radius: 16px; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+                <i class="fas fa-heart" style="font-size: 2.5rem; color: var(--accent-green); margin-bottom: 1rem;"></i>
+                <h3>Pasiune</h3>
+                <p>Prăjim cu suflet, pentru tine</p>
+            </div>
+        </div>
+    </section>
+   
+
+    <footer>
+        <p>© 2025 Café Noir – Boabe de cafea specialty</p>
+        <div class="social">
+            <a href="#" style="margin: 0 12px; font-size: 1.4rem;"><i class="fab fa-facebook"></i></a>
+            <a href="#" style="margin: 0 12px; font-size: 1.4rem;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="margin: 0 12px; font-size: 1.4rem;"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

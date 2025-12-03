@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Café Noir</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXX-Y"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-XXXXX-Y');
+    </script>
+</head>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Café Noir</a>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="products.html">Produse</a></li>
+            <li><a href="about.html">Despre</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <input type="text" id="searchInput" placeholder="Caută cafea...">
+            <button class="search-btn" onclick="searchFunction()">Search</button>
+            <button id="themeToggle" class="theme-btn">Moon</button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO CONTACT ==================== -->
+    <section class="hero" style="min-height: 60vh; text-align: center; background: linear-gradient(rgba(44,27,18,0.7), rgba(44,27,18,0.7)), url('assets/img/contact-hero.jpg') center/cover no-repeat;">
+        <div class="hero-content" style="max-width: 800px;">
+            <h1 style="color: white; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">Contactează-ne</h1>
+            <p style="color: #eee; font-size: 1.3rem;">Suntem aici pentru tine. Scrie-ne oricând!</p>
+        </div>
+    </section>
+
+<!-- ==================== CONTACT FORM – FĂRĂ NICIUN REDIRECT ==================== -->
+<section class="contact-form">
+    <h2>Trimite-ne un mesaj</h2>
+    
+    <!-- MESAJ DE SUCCES -->
+    <div id="successMessage" style="display:none; text-align:center; padding:2.5rem; background:#d4edda; border:2px solid #28a745; border-radius:16px; margin:2rem 0;">
+        <h3 style="color:#155724; margin:0 0 1rem;">Mesajul a fost trimis cu succes!</h3>
+        <p style="color:#155724; margin:0;">Îți răspundem în maxim 24h. Mulțumim că ne-ai contactat!</p>
+    </div>
+
+    <!-- FORMULARUL CU AJAX (trimite fără refresh și fără redirect) -->
+    <form id="contactForm">
+        <input type="text" name="name" placeholder="Nume complet" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="tel" name="phone" placeholder="Telefon (ex: 0723456789)" pattern="[0-9]{10}" required>
+        <textarea name="message" rows="6" placeholder="Mesajul tău..." required></textarea>
+        <button type="submit">Trimite Mesajul</button>
+    </form>
+
+    <p style="text-align:center; margin-top:1rem; font-size:0.9rem; color:#666;">
+        Rămâi pe site – mesajul ajunge direct la noi!
+    </p>
+</section>
+
+    <!-- ==================== CONTACT INFO ==================== -->
+    <section style="padding: 3rem 5%; text-align: center; background: #f9f5f0;">
+        <h2 style="margin-bottom: 2rem;">Informații de Contact</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 3rem; max-width: 1000px; margin: 0 auto;">
+            <div style="flex: 1; min-width: 250px;">
+                <i class="fas fa-map-marker-alt" style="font-size: 2rem; color: var(--coffee-brown); margin-bottom: 1rem;"></i>
+                <h3>Adresă</h3>
+                <p>Str. Aromelor 12, București, România</p>
+            </div>
+            <div style="flex: 1; min-width: 250px;">
+                <i class="fas fa-phone" style="font-size: 2rem; color: var(--coffee-brown); margin-bottom: 1rem;"></i>
+                <h3>Telefon</h3>
+                <p><a href="tel:+40723456789" style="color: var(--coffee-brown);">+40 723 456 789</a></p>
+            </div>
+            <div style="flex: 1; min-width: 250px;">
+                <i class="fas fa-envelope" style="font-size: 2rem; color: var(--coffee-brown); margin-bottom: 1rem;"></i>
+                <h3>Email</h3>
+                <p><a href="mailto:hello@cafenoir.ro" style="color: var(--coffee-brown);">hello@cafenoir.ro</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FIXED BUTTONS CU TOOLTIP ANIMAT ==================== -->
+<div class="fixed-buttons">
+    <button class="scroll-btn" onclick="scrollToTop()">Up</button>
+    <button class="scroll-btn" onclick="scrollToBottom()">Down</button>
+    
+    <!-- HELP BUTTON CU TOOLTIP -->
+    <div class="help-container">
+        <button class="help-btn">?</button>
+        <div class="help-tooltip">
+            <div class="tooltip-arrow"></div>
+            <div class="tooltip-content">
+                <strong>Bine ai venit la Café Noir!</strong><br><br>
+                Navighează prin meniu sus<br>
+                Caută cafea în bara de căutare<br>
+                Apasă Up/Down pentru scroll rapid<br>
+                Schimbă tema cu Moon/Sun<br><br>
+                <em>Orice întrebare? Scrie-ne la contact!</em>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <p>© 2025 Café Noir – Boabe de cafea specialty</p>
+        <div class="social">
+            <a href="#" style="margin: 0 12px; font-size: 1.4rem;"><i class="fab fa-facebook"></i></a>
+            <a href="#" style="margin: 0 12px; font-size: 1.4rem;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="margin: 0 12px; font-size: 1.4rem;"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <!-- ==================== JS ==================== -->
+    <script src="js/script.js"></script>
+</body>
+</html>

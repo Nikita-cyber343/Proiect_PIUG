@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Noir - Boabe de Cafea Specialty</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXX-Y"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-XXXXX-Y');
+    </script>
+</head>
+<!-- ==================== FIXED BUTTONS CU TOOLTIP ANIMAT ==================== -->
+<div class="fixed-buttons">
+    <button class="scroll-btn" onclick="scrollToTop()">Up</button>
+    <button class="scroll-btn" onclick="scrollToBottom()">Down</button>
+    
+    <!-- HELP BUTTON CU TOOLTIP -->
+    <div class="help-container">
+        <button class="help-btn">?</button>
+        <div class="help-tooltip">
+            <div class="tooltip-arrow"></div>
+            <div class="tooltip-content">
+                <strong>Bine ai venit la Café Noir!</strong><br><br>
+                Navighează prin meniu sus<br>
+                Caută cafea în bara de căutare<br>
+                Apasă Up/Down pentru scroll rapid<br>
+                Schimbă tema cu Moon/Sun<br><br>
+                <em>Orice întrebare? Scrie-ne la contact!</em>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Café Noir</a>
+        <ul>
+            <li><a href="index.html" class="active">Acasă</a></li>
+            <li><a href="products.html">Produse</a></li>
+            <li><a href="about.html">Despre</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <input type="text" id="searchInput" placeholder="Caută cafea...">
+            <button class="search-btn" onclick="searchFunction()">Search</button>
+            <button id="themeToggle" class="theme-btn">Moon</button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Boabe de cafea <span class="highlight">specialty</span></h1>
+            <p>Proaspăt prăjite. Aromă intensă. Experiență unică.</p>
+            <a href="products.html" class="btn-primary">Descoperă Aromele</a>
+        </div>
+        <div class="hero-image">
+            <img src="assets/img/hero-coffee.jpg" alt="Cafea proaspăt prăjită">
+        </div>
+    </section>
+
+<!-- ==================== CAROUSEL CU SĂGEȚI FONT AWESOME (FĂRĂ TEXT) ==================== -->
+<section class="carousel-container">
+    <div class="carousel">
+        <div class="slides">
+            <img src="assets/img/coffee1.jpg" alt="Cafea 1" class="active">
+            <img src="assets/img/coffee2.jpg" alt="Cafea 2">
+            <img src="assets/img/coffee3.jpg" alt="Cafea 3">
+            <img src="assets/img/coffee4.jpg" alt="Cafea 4">
+        </div>
+        
+        <!-- SĂGEȚI DOAR CU ICON (fără text) -->
+        <button class="carousel-prev" onclick="prevSlide()">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="carousel-next" onclick="nextSlide()">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <!-- DOTS -->
+        <div class="carousel-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </div>
+</section>
+
+    <!-- ==================== VIDEO YOUTUBE ==================== -->
+    <section style="text-align: center; padding: 3rem 5%;">
+        <h2>Cum prăjim cafeaua</h2>
+        <div style="max-width: 800px; margin: 2rem auto; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            <iframe width="100%" height="450" src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                    title="YouTube video" frameborder="0" allowfullscreen 
+                    style="border-radius: 16px;"></iframe>
+        </div>
+    </section>
+
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <p>© 2025 Café Noir – Boabe de cafea specialty</p>
+        <div class="social">
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <!-- ==================== JS ==================== -->
+    <script src="js/script.js"></script>
+</body>
+</html>

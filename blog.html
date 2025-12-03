@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Café Noir</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXX-Y"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-XXXXX-Y');
+    </script>
+</head>
+<!-- ==================== FIXED BUTTONS CU TOOLTIP ANIMAT ==================== -->
+<div class="fixed-buttons">
+    <button class="scroll-btn" onclick="scrollToTop()">Up</button>
+    <button class="scroll-btn" onclick="scrollToBottom()">Down</button>
+    
+    <!-- HELP BUTTON CU TOOLTIP -->
+    <div class="help-container">
+        <button class="help-btn">?</button>
+        <div class="help-tooltip">
+            <div class="tooltip-arrow"></div>
+            <div class="tooltip-content">
+                <strong>Bine ai venit la Café Noir!</strong><br><br>
+                Navighează prin meniu sus<br>
+                Caută cafea în bara de căutare<br>
+                Apasă Up/Down pentru scroll rapid<br>
+                Schimbă tema cu Moon/Sun<br><br>
+                <em>Orice întrebare? Scrie-ne la contact!</em>
+            </div>
+        </div>
+    </div>
+</div>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Café Noir</a>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="products.html">Produse</a></li>
+            <li><a href="about.html">Despre</a></li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <input type="text" id="searchInput" placeholder="Caută articole...">
+            <button class="search-btn" onclick="searchFunction()">Search</button>
+            <button id="themeToggle" class="theme-btn">Moon</button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO BLOG ==================== -->
+    <section class="hero" style="min-height: 60vh; background: linear-gradient(rgba(44,27,18,0.7), rgba(44,27,18,0.7)), url('assets/img/blog-hero.jpg') center/cover no-repeat;">
+        <div class="hero-content" style="text-align: center; max-width: 800px;">
+            <h1 style="color: white; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">Blogul Café Noir</h1>
+            <p style="color: #eee; font-size: 1.3rem;">Povești, sfaturi și secrete din lumea cafelei</p>
+        </div>
+    </section>
+
+    <!-- ==================== BLOG POSTS ==================== -->
+    <section style="padding: 4rem 5%; max-width: 1200px; margin: 0 auto;">
+        <div style="display: grid; gap: 3rem;">
+
+            <!-- Post 1 -->
+            <article style="display: flex; flex-wrap: wrap; gap: 2rem; background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+                <img src="assets/img/blog1.jpg" alt="Cum alegi cafeaua" style="flex: 1; min-width: 300px; height: 250px; object-fit: cover;">
+                <div style="flex: 2; min-width: 300px; padding: 2rem;">
+                    <h3>Cum să alegi cafeaua perfectă pentru tine</h3>
+                    <p style="color: #666; margin: 1rem 0; font-size: 0.95rem;"><i class="far fa-calendar"></i> 15 Octombrie 2025</p>
+                    <p>Arabica vs Robusta, prăjire ușoară vs întunecată – ghid complet pentru începători și pasionați.</p>
+                    <a href="#" style="color: var(--coffee-brown); font-weight: 500;">Citește mai mult →</a>
+                </div>
+            </article>
+
+            <!-- Post 2 -->
+            <article style="display: flex; flex-wrap: wrap; gap: 2rem; background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+                <img src="assets/img/blog2.jpg" alt="Metode de preparare" style="flex: 1; min-width: 300px; height: 250px; object-fit: cover;">
+                <div style="flex: 2; min-width: 300px; padding: 2rem;">
+                    <h3>3 metode de preparare acasă (fără barista)</h3>
+                    <p style="color: #666; margin: 1rem 0; font-size: 0.95rem;"><i class="far fa-calendar"></i> 8 Octombrie 2025</p>
+                    <p>V60, French Press, Aeropress – care e cea mai bună pentru tine?</p>
+                    <a href="#" style="color: var(--coffee-brown); font-weight: 500;">Citește mai mult →</a>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Video încorporat -->
+        <div style="margin: 4rem 0; text-align: center;">
+            <h2 style="margin-bottom: 2rem;">Cum prăjim cafeaua (video)</h2>
+            <div style="max-width: 800px; margin: 0 auto; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <iframe width="100%" height="450" src="https://www.youtube.com/embed/OTs4k1l8vZc" 
+                        title="Prăjire cafea" frameborder="0" allowfullscreen 
+                        style="border-radius: 16px;"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Café Noir – Boabe de cafea specialty</p>
+        <div class="social">
+            <a href="#" style="margin: 0 12px; font-size: 1.4rem;"><i class="fab fa-facebook"></i></a>
+            <a href="#" style="margin: 0 12px; font-size: 1.4rem;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="margin: 0 12px; font-size: 1.4rem;"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produse - Café Noir</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXX-Y"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-XXXXX-Y');
+    </script>
+</head>
+<!-- ==================== FIXED BUTTONS CU TOOLTIP ANIMAT ==================== -->
+<div class="fixed-buttons">
+    <button class="scroll-btn" onclick="scrollToTop()">Up</button>
+    <button class="scroll-btn" onclick="scrollToBottom()">Down</button>
+    
+    <!-- HELP BUTTON CU TOOLTIP -->
+    <div class="help-container">
+        <button class="help-btn">?</button>
+        <div class="help-tooltip">
+            <div class="tooltip-arrow"></div>
+            <div class="tooltip-content">
+                <strong>Bine ai venit la Café Noir!</strong><br><br>
+                Navighează prin meniu sus<br>
+                Caută cafea în bara de căutare<br>
+                Apasă Up/Down pentru scroll rapid<br>
+                Schimbă tema cu Moon/Sun<br><br>
+                <em>Orice întrebare? Scrie-ne la contact!</em>
+            </div>
+        </div>
+    </div>
+</div>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Café Noir</a>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="products.html" class="active">Produse</a></li>
+            <li><a href="about.html">Despre</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <input type="text" id="searchInput" placeholder="Caută cafea...">
+            <button class="search-btn" onclick="searchFunction()">Search</button>
+            <button id="themeToggle" class="theme-btn">Moon</button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO PRODUSE ==================== -->
+    <section class="hero" style="min-height: 60vh; text-align: center; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/img/products-hero.jpg') center/cover no-repeat;">
+        <div class="hero-content" style="max-width: 800px;">
+            <h1 style="color: white; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">Colecția Noastră</h1>
+            <p style="color: #eee; font-size: 1.3rem;">Boabe de cafea 100% Arabica, prăjite artizanal</p>
+        </div>
+    </section>
+
+    <!-- ==================== PRODUCT GRID ==================== -->
+    <section class="products-grid">
+        <!-- Produs 1 -->
+        <div class="product-card">
+            <img src="assets/img/ethiopia.jpg" alt="Ethiopia Yirgacheffe">
+            <h3>Ethiopia Yirgacheffe</h3>
+            <p><strong>Origine:</strong> Etiopia</p>
+            <p><strong>Note:</strong> lămâie, floare de portocal, ceai negru</p>
+            <p class="price">85 RON <span>/ 250g</span></p>
+            <button class="btn-secondary">Adaugă în coș</button>
+        </div>
+
+        <!-- Produs 2 -->
+        <div class="product-card">
+            <img src="assets/img/colombia.jpg" alt="Colombia Supremo">
+            <h3>Colombia Supremo</h3>
+            <p><strong>Origine:</strong> Columbia</p>
+            <p><strong>Note:</strong> ciocolată neagră, caramel, nuci</p>
+            <p class="price">78 RON <span>/ 250g</span></p>
+            <button class="btn-secondary">Adaugă în coș</button>
+        </div>
+
+        <!-- Produs 3 -->
+        <div class="product-card">
+            <img src="assets/img/kenya.jpg" alt="Kenya AA">
+            <h3>Kenya Murang'A</h3>
+            <p><strong>Origine:</strong> Kenya</p>
+            <p><strong>Note:</strong> coacăze negre, grapefruit, vin roșu</p>
+            <p class="price">92 RON <span>/ 250g</span></p>
+            <button class="btn-secondary">Adaugă în coș</button>
+        </div>
+
+        <!-- Produs 4 -->
+        <div class="product-card">
+            <img src="assets/img/brazil.jpg" alt="Brazil Santos">
+            <h3>Brazil Cerrado<h3>
+            <p><strong>Origine:</strong> Brazilia</p>
+            <p><strong>Note:</strong> alune, ciocolată cu lapte, corp cremos</p>
+            <p class="price">72 RON <span>/ 250g</span></p>
+            <button class="btn-secondary">Adaugă în coș</button>
+        </div>
+
+        <!-- Produs 5 -->
+        <div class="product-card">
+            <img src="assets/img/honduras.jpg" alt="Honduras Del Campo">
+            <h3>Honduras Del Campo</h3>
+            <p><strong>Origine:</strong> Honduras</p>
+            <p><strong>Note:</strong> caramel, ciocolată, coacăze negre</p>
+            <p class="price">88 RON <span>/ 250g</span></p>
+            <button class="btn-secondary">Adaugă în coș</button>
+        </div>
+
+        <!-- Produs 6 -->
+        <div class="product-card">
+            <img src="assets/img/costa-rica.jpg" alt="Costa Rica Tarrazu">
+            <h3>Costa Rica Tarrazu</h3>
+            <p><strong>Origine:</strong> Costa Rica</p>
+            <p><strong>Note:</strong> miere, piersică, aciditate strălucitoare</p>
+            <p class="price">90 RON <span>/ 250g</span></p>
+            <button class="btn-secondary">Adaugă în coș</button>
+        </div>
+    </section>
+
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <p>© 2025 Café Noir – Boabe de cafea specialty</p>
+        <div class="social">
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <!-- ==================== JS ==================== -->
+    <script src="js/script.js"></script>
+</body>
+</html>
